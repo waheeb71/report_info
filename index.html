@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" style=""><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير جمع معلومات عن teleyemen.com.ye</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Tajawal', sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 210mm;
+        margin: 0 auto;
+        padding: 20mm;
+        background-color: white;
+        box-sizing: border-box;
+        position: relative;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: 'Cairo', sans-serif;
+        color: #2c3e50;
+        margin-bottom: 0.5em;
+      }
+
+      .header-section {
+        text-align: center;
+        border-bottom: 3px solid #2c3e50;
+        padding-bottom: 20px;
+        margin-bottom: 30px;
+      }
+
+      .student-name {
+        font-size: 24pt;
+        font-weight: 700;
+        color: #000;
+        margin: 0;
+        padding: 5px 0;
+      }
+
+      .report-title {
+        font-size: 18pt;
+        font-weight: 600;
+        color: #2c3e50;
+        margin: 10px 0;
+      }
+
+      .report-date {
+        font-size: 12pt;
+        color: #7f8c8d;
+      }
+
+      .section {
+        margin-bottom: 30px;
+      }
+
+      .section-title {
+        background-color: #ecf0f1;
+        padding: 10px;
+        border-right: 5px solid #2980b9;
+        font-size: 16pt;
+        margin-bottom: 15px;
+      }
+
+      p {
+        text-align: justify;
+        margin-bottom: 15px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        font-size: 10pt;
+        page-break-inside: avoid;
+      }
+
+      th,
+      td {
+        border: 1px solid #bdc3c7;
+        padding: 8px 12px;
+        text-align: right;
+        vertical-align: top;
+      }
+
+      th {
+        background-color: #2c3e50;
+        color: white;
+        font-weight: 600;
+        font-family: 'Cairo', sans-serif;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f9f9f9;
+      }
+
+      ul {
+        list-style-type: disc;
+        margin-right: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      .map-container {
+        width: 100%;
+        margin: 20px 0;
+        border: 1px solid #ddd;
+        padding: 10px;
+        background: #fafafa;
+      }
+
+      /* SVG Styles */
+      svg {
+        width: 100%;
+        height: auto;
+        font-family: 'Tajawal', sans-serif;
+      }
+
+      .node-rect {
+        fill: white;
+        stroke-width: 2px;
+        rx: 5;
+        ry: 5;
+      }
+
+      .node-text {
+        font-size: 12px;
+        font-weight: bold;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+
+      .link {
+        stroke: #95a5a6;
+        stroke-width: 1.5px;
+      }
+
+      .legend {
+        font-size: 10px;
+      }
+
+      /* Print Settings */
+      @media print {
+        body {
+          width: 210mm;
+          height: 297mm;
+          padding: 20mm;
+          margin: 0;
+        }
+        .page-break {
+          page-break-before: always;
+        }
+        table {
+          page-break-inside: auto;
+        }
+        tr {
+          page-break-inside: avoid;
+          page-break-after: auto;
+        }
+        thead {
+          display: table-header-group;
+        }
+        tfoot {
+          display: table-footer-group;
+        }
+      }
+    </style>
+  </head>
+  <body style="">
+    <!-- Header Section -->
+    <div class="header-section">
+      <div class="student-name">الطالب: وهيب مهيوب</div>
+      <div class="report-title">تقرير جمع معلومات عن موقع teleyemen.com.ye</div>
+      <div class="report-date">1 أبريل 2026</div>
+    </div>
+
+    <!-- Introduction -->
+    <div class="section">
+  
+      <p>
+        يستعرض هذا التقرير نتائج عملية جمع المعلومات والتحليل الفني لموقع وبنية شركة تيليمن للاتصالات
+        (teleyemen.com.ye). تم تنظيم التقرير ليغطي جانبين رئيسيين: الاستطلاع السلبي (Passive Reconnaissance) الذي يعتمد
+        على المصادر المتاحة علنًا، والاستطلاع النشط (Active Reconnaissance) الذي يتضمن التفاعل المباشر مع الخوادم، بهدف
+        رسم صورة واضحة للبنية التحتية والخدمات الرقمية للشركة.
+      </p>
+    </div>
+
+    <!-- Section 1: Passive Reconnaissance -->
+    <div class="section">
+      <h3 class="section-title">القسم الأول:  (Passive Reconnaissance)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th width="30%">الفئة</th>
+            <th>المعلومات</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>النطاق المستهدف</td>
+            <td>teleyemen.com.ye</td>
+          </tr>
+          <tr>
+            <td>الجهة المالكة</td>
+            <td>Yemen International Telecommunications Co. / YNET</td>
+          </tr>
+          <tr>
+            <td>الدولة</td>
+            <td>اليمن</td>
+          </tr>
+          <tr>
+            <td>رقم النظام المستقل (ASN)</td>
+            <td>AS12486</td>
+          </tr>
+          <tr>
+            <td>نطاقات الشبكة</td>
+            <td>195.94.13.0/24 — 195.94.10.0/24 — 195.94.14.0/24 — 195.94.16.0/21 — IPv6: 2a02:e280::/29</td>
+          </tr>
+          <tr>
+            <td>خوادم الأسماء (NS)</td>
+            <td>sah1.ye — sah2.ye — sah3.ye</td>
+          </tr>
+          <tr>
+            <td>خوادم البريد (MX)</td>
+            <td>gateway.teleyemen.com.ye — gateway2.teleyemen.com.ye — gateway3.teleyemen.com.ye</td>
+          </tr>
+          <tr>
+            <td>عنوان IPv4 الرئيسي</td>
+            <td>195.94.23.13</td>
+          </tr>
+          <tr>
+            <td>عنوان IPv6</td>
+            <td>2a02:e280:8:c8::1333</td>
+          </tr>
+          <tr>
+            <td>الأسماء الفرعية البارزة</td>
+            <td>
+              www — website — host — mail — autodiscover — drive — vpn — ccp — cp — hosting — mx2 —
+              gateway/gateway2/gateway3 — exp-e1 — exp-e2 — meetme — adssplus
+            </td>
+          </tr>
+          <tr>
+            <td>خدمات SRV الظاهرة</td>
+            <td>_sip — _sips — _collab-edge (موجهة إلى exp-e1 و exp-e2)</td>
+          </tr>
+          <tr>
+            <td>البنية التقنية للموقع</td>
+            <td>Nginx — Joomla — PHP — Bootstrap</td>
+          </tr>
+          <tr>
+            <td>مكتبات وواجهات أمامية</td>
+            <td>
+              jQuery — jQuery Migrate — Modernizr — OWL Carousel — PhotoSwipe — LazySizes — GSAP — Flot — Font Awesome —
+              Google Font API
+            </td>
+          </tr>
+          <tr>
+            <td>أدوات التحليل والمؤشرات</td>
+            <td>Google Analytics — RSS — HTTP/3</td>
+          </tr>
+          <tr>
+            <td>خصائص أمنية ظاهرة</td>
+            <td>HSTS مفعّل</td>
+          </tr>
+          <tr>
+            <td>الشهادة الرقمية (جهة الإصدار)</td>
+            <td>DigiCert Global G2 TLS RSA SHA256 2020 CA1</td>
+          </tr>
+          <tr>
+            <td>صلاحية الشهادة</td>
+            <td>2025-08-10 إلى 2026-07-01</td>
+          </tr>
+          <tr>
+            <td>موضوع الشهادة</td>
+            <td>YEMEN INTERNATIONAL TELECOMMUNICATIONS COMPANY (LLC) — Sana'a</td>
+          </tr>
+          <tr>
+            <td>الأسماء البديلة (SAN)</td>
+            <td>Mail.teleyemen.com.ye — Mail.y.net.ye — autodiscover.teleyemen.com.ye — www.teleyemen.com.ye</td>
+          </tr>
+          <tr>
+            <td>جدار الحماية (WAF)</td>
+            <td>لم يُكتشف جدار حماية ظاهر</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Page Break for Printing -->
+    <div class="page-break"></div>
+
+    <!-- Section 2: Active Reconnaissance -->
+    <div class="section">
+      <h3 class="section-title">القسم الثاني: الاستطلاع النشط (Active Reconnaissance)</h3>
+
+      <h4>1. جدول الخوادم والخدمات المكتشفة</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>الخادم / الاسم</th>
+            <th>عنوان IP</th>
+            <th>الدور أو الوظيفة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>www.teleyemen.com.ye</td>
+            <td>195.94.23.13</td>
+            <td>خادم الموقع الرئيسي</td>
+          </tr>
+          <tr>
+            <td>website.teleyemen.com.ye</td>
+            <td>195.94.23.14</td>
+            <td>خادم ويب إضافي</td>
+          </tr>
+          <tr>
+            <td>mail.teleyemen.com.ye</td>
+            <td>195.94.13.40 / 195.94.14.40</td>
+            <td>خدمة البريد الإلكتروني</td>
+          </tr>
+          <tr>
+            <td>autodiscover.teleyemen.com.ye</td>
+            <td>195.94.14.40</td>
+            <td>اكتشاف إعدادات البريد</td>
+          </tr>
+          <tr>
+            <td>gateway.teleyemen.com.ye</td>
+            <td>195.94.13.202</td>
+            <td>بوابة بريد/شبكة (MX)</td>
+          </tr>
+          <tr>
+            <td>gateway2.teleyemen.com.ye</td>
+            <td>195.94.10.244</td>
+            <td>بوابة بريد/شبكة (MX)</td>
+          </tr>
+          <tr>
+            <td>gateway3.teleyemen.com.ye</td>
+            <td>195.94.13.72</td>
+            <td>بوابة بريد/شبكة (MX)</td>
+          </tr>
+          <tr>
+            <td>mx2.teleyemen.com.ye</td>
+            <td>195.94.13.202</td>
+            <td>بوابة بريد إضافية</td>
+          </tr>
+          <tr>
+            <td>exp-e1.teleyemen.com.ye</td>
+            <td>195.94.13.68</td>
+            <td>خادم تعاون واتصال</td>
+          </tr>
+          <tr>
+            <td>exp-e2.teleyemen.com.ye</td>
+            <td>195.94.13.69</td>
+            <td>خادم تعاون واتصال</td>
+          </tr>
+          <tr>
+            <td>exp-e1.meetme.teleyemen.com.ye</td>
+            <td>195.94.13.68</td>
+            <td>خدمة اجتماعات (MeetMe)</td>
+          </tr>
+          <tr>
+            <td>exp-e2.meetme.teleyemen.com.ye</td>
+            <td>195.94.13.69</td>
+            <td>خدمة اجتماعات (MeetMe)</td>
+          </tr>
+          <tr>
+            <td>ccp.teleyemen.com.ye</td>
+            <td>195.94.13.50</td>
+            <td>خدمة ويب/إدارة</td>
+          </tr>
+          <tr>
+            <td>drive.teleyemen.com.ye</td>
+            <td>195.94.13.94</td>
+            <td>تخزين ملفات (Apache - Login)</td>
+          </tr>
+          <tr>
+            <td>vpn.teleyemen.com.ye</td>
+            <td>195.94.13.10</td>
+            <td>خدمة VPN</td>
+          </tr>
+          <tr>
+            <td>cp.teleyemen.com.ye</td>
+            <td>195.94.13.225</td>
+            <td>لوحة تحكم</td>
+          </tr>
+          <tr>
+            <td>hosting.teleyemen.com.ye</td>
+            <td>195.94.13.225</td>
+            <td>استضافة</td>
+          </tr>
+          <tr>
+            <td>adssplus.teleyemen.com.ye</td>
+            <td>195.94.13.78</td>
+            <td>خدمة إضافية</td>
+          </tr>
+          <tr>
+            <td>host.teleyemen.com.ye</td>
+            <td>195.94.23.13</td>
+            <td>اسم بديل لخادم الويب</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>2. جدول المنافذ المفتوحة على الخادم (195.94.13.50)</h4>
+      <table>
+        <thead>
+          <tr>
+            <th width="15%">المنفذ</th>
+            <th width="15%">الحالة</th>
+            <th width="20%">الخدمة</th>
+            <th>ملاحظات</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>53/tcp</td>
+            <td>مفتوح</td>
+            <td>DNS</td>
+            <td>يعمل ببرنامج Unbound</td>
+          </tr>
+          <tr>
+            <td>80/tcp</td>
+            <td>مفتوح</td>
+            <td>HTTP</td>
+            <td>يعيد استجابة 403 Forbidden</td>
+          </tr>
+          <tr>
+            <td>443/tcp</td>
+            <td>مفتوح</td>
+            <td>HTTPS</td>
+            <td>يعيد استجابة 403 Forbidden</td>
+          </tr>
+          <tr>
+            <td>8443/tcp</td>
+            <td>مفتوح</td>
+            <td>HTTPS-Alt</td>
+            <td>خدمة ويب آمنة إضافية</td>
+          </tr>
+          <tr>
+            <td>21, 22...</td>
+            <td>مفلترة</td>
+            <td>متنوعة</td>
+            <td>لا يوجد وصول مباشر (SSH, FTP, etc.)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Section 3: Analysis -->
+    <div class="section">
+      <h3 class="section-title">القسم الثالث: الملاحظات التحليلية</h3>
+      <ul>
+        <li>
+          البنية التحتية للموقع ليست مركزية، بل موزعة لتشمل خوادم ويب متعددة، وبنية بريد مستقلة، وخوادم للتعاون والاتصال
+          (VoIP/Meeting)، بالإضافة إلى خوادم خاصة بالاستضافة والإدارة.
+        </li>
+        <li>
+          يعتمد الموقع الرئيسي تقنيًا على خادم الويب Nginx، مع نظام إدارة المحتوى Joomla المبني على لغة PHP، ويستخدم
+          إطار العمل Bootstrap في الواجهة الأمامية.
+        </li>
+        <li>
+          لوحظ تنوع في بيئات التشغيل، حيث تعمل خدمة الملفات (drive) على خادم Apache/2.4.52 (Ubuntu)، بينما الخدمات
+          الأخرى تعتمد على Nginx، مما يشير إلى بيئة غير متجانسة ومرنة.
+        </li>
+        <li>
+          الشهادة الأمنية (TLS) صادرة بشكل رسمي وموثوق لاسم الشركة من DigiCert، وتغطي النطاق الرئيسي وعدة نطاقات فرعية
+          حيوية، بصلاحية ممتدة حتى منتصف عام 2026.
+        </li>
+        <li>
+          لم تظهر أدوات الحماية التقليدية لتطبيقات الويب (WAF) بشكل واضح أثناء الفحص العام، وقد يعتمد الموقع على حماية
+          على مستوى الشبكة أو إعدادات جدار حماية غير معلنة.
+        </li>
+      </ul>
+    </div>
+
+    <!-- Page Break for Printing -->
+    <div class="page-break"></div>
+
+    <!-- Section 4: Network Map -->
+    <div class="section">
+      <h3 class="section-title">القسم الرابع: خريطة الشبكة</h3>
+      <p>مخطط توضيحي للبنية الشبكية الموزعة لخدمات teleyemen.com.ye بناءً على البيانات المجمعة:</p>
+
+      <div class="map-container">
+        <svg viewBox="0 0 960 820" xmlns="http://www.w3.org/2000/svg" style="font-family:'Tajawal',Arial,sans-serif;">
+          <!-- Background -->
+          <rect width="960" height="820" fill="#f8f9fa" rx="10"></rect>
+
+          <!-- Title -->
+          <text x="480" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#2c3e50">خريطة البنية الشبكية لـ teleyemen.com.ye</text>
+
+          <!-- ========== LINES (drawn first so nodes appear on top) ========== -->
+
+          <!-- Center to DNS (top-left) -->
+          <line x1="480" y1="120" x2="165" y2="155" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="6,4"></line>
+          <!-- Center to Web (top) -->
+          <line x1="480" y1="100" x2="480" y2="60" stroke="#27ae60" stroke-width="2.5"></line>
+          <!-- Center to Mail (right) -->
+          <line x1="570" y1="120" x2="760" y2="155" stroke="#d35400" stroke-width="2.5"></line>
+          <!-- Center to Collab (bottom) -->
+          <line x1="480" y1="140" x2="480" y2="530" stroke="#8e44ad" stroke-width="2.5"></line>
+          <!-- Center to Services (left) -->
+          <line x1="390" y1="120" x2="200" y2="330" stroke="#c0392b" stroke-width="2.5"></line>
+
+          <!-- Web group → sub-nodes -->
+          <line x1="350" y1="215" x2="260" y2="280" stroke="#27ae60" stroke-width="1.5"></line>
+          <line x1="480" y1="215" x2="480" y2="280" stroke="#27ae60" stroke-width="1.5"></line>
+          <line x1="610" y1="215" x2="700" y2="280" stroke="#27ae60" stroke-width="1.5"></line>
+
+          <!-- Mail group → sub-nodes -->
+          <line x1="760" y1="210" x2="690" y2="290" stroke="#d35400" stroke-width="1.5"></line>
+          <line x1="800" y1="210" x2="820" y2="290" stroke="#d35400" stroke-width="1.5"></line>
+          <line x1="820" y1="210" x2="870" y2="290" stroke="#d35400" stroke-width="1.5"></line>
+          <line x1="840" y1="210" x2="860" y2="410" stroke="#d35400" stroke-width="1.5"></line>
+
+          <!-- Collab → sub-nodes -->
+          <line x1="420" y1="590" x2="310" y2="670" stroke="#8e44ad" stroke-width="1.5"></line>
+          <line x1="540" y1="590" x2="650" y2="670" stroke="#8e44ad" stroke-width="1.5"></line>
+
+          <!-- Services → sub-nodes -->
+          <line x1="200" y1="385" x2="110" y2="470" stroke="#c0392b" stroke-width="1.5"></line>
+          <line x1="200" y1="385" x2="200" y2="470" stroke="#c0392b" stroke-width="1.5"></line>
+          <line x1="200" y1="385" x2="300" y2="470" stroke="#c0392b" stroke-width="1.5"></line>
+          <line x1="200" y1="385" x2="200" y2="560" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4,3"></line>
+
+          <!-- ========== CENTER NODE ========== -->
+          <rect x="370" y="95" width="220" height="60" rx="10" fill="#2c3e50" stroke="#1a252f" stroke-width="2"></rect>
+          <text x="480" y="122" text-anchor="middle" font-size="15" font-weight="bold" fill="white">teleyemen.com.ye</text>
+          <text x="480" y="143" text-anchor="middle" font-size="11" fill="#bdc3c7">AS12486 | Yemen</text>
+
+          <!-- ========== DNS GROUP (top-left) ========== -->
+          <rect x="80" y="135" width="170" height="50" rx="8" fill="#7f8c8d" stroke="#5d6d7e" stroke-width="1.5"></rect>
+          <text x="165" y="157" text-anchor="middle" font-size="12" font-weight="bold" fill="white">خوادم الأسماء (DNS)</text>
+          <text x="165" y="174" text-anchor="middle" font-size="10" fill="#ecf0f1">sah1.ye · sah2.ye · sah3.ye</text>
+
+          <!-- ========== WEB GROUP (top) ========== -->
+          <rect x="290" y="175" width="380" height="50" rx="8" fill="#27ae60" stroke="#1e8449" stroke-width="1.5"></rect>
+          <text x="480" y="197" text-anchor="middle" font-size="13" font-weight="bold" fill="white">🌐  خوادم الويب</text>
+          <text x="480" y="215" text-anchor="middle" font-size="10" fill="#d5f5e3">Web Servers Group</text>
+
+          <!-- Web sub-nodes -->
+          <rect x="185" y="280" width="155" height="45" rx="6" fill="white" stroke="#27ae60" stroke-width="1.5"></rect>
+          <text x="262" y="299" text-anchor="middle" font-size="11" font-weight="bold" fill="#27ae60">www.teleyemen.com.ye</text>
+          <text x="262" y="315" text-anchor="middle" font-size="10" fill="#555">195.94.23.13</text>
+
+          <rect x="402" y="280" width="155" height="45" rx="6" fill="white" stroke="#27ae60" stroke-width="1.5"></rect>
+          <text x="479" y="299" text-anchor="middle" font-size="11" font-weight="bold" fill="#27ae60">host.teleyemen.com.ye</text>
+          <text x="479" y="315" text-anchor="middle" font-size="10" fill="#555">195.94.23.13</text>
+
+          <rect x="625" y="280" width="160" height="45" rx="6" fill="white" stroke="#27ae60" stroke-width="1.5"></rect>
+          <text x="705" y="299" text-anchor="middle" font-size="11" font-weight="bold" fill="#27ae60">website.teleyemen.com.ye</text>
+          <text x="705" y="315" text-anchor="middle" font-size="10" fill="#555">195.94.23.14</text>
+
+          <!-- ========== MAIL GROUP (right) ========== -->
+          <rect x="700" y="145" width="210" height="55" rx="8" fill="#d35400" stroke="#a04000" stroke-width="1.5"></rect>
+          <text x="805" y="168" text-anchor="middle" font-size="13" font-weight="bold" fill="white">✉️  خوادم البريد</text>
+          <text x="805" y="188" text-anchor="middle" font-size="10" fill="#fde8d8">Mail Servers Group</text>
+
+          <!-- Mail sub-nodes -->
+          <rect x="610" y="295" width="175" height="45" rx="6" fill="white" stroke="#d35400" stroke-width="1.5"></rect>
+          <text x="697" y="313" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#d35400">mail.teleyemen.com.ye</text>
+          <text x="697" y="329" text-anchor="middle" font-size="10" fill="#555">195.94.13.40 / 195.94.14.40</text>
+
+          <rect x="735" y="295" width="175" height="45" rx="6" fill="white" stroke="#d35400" stroke-width="1.5"></rect>
+          <text x="822" y="313" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#d35400">autodiscover</text>
+          <text x="822" y="329" text-anchor="middle" font-size="10" fill="#555">195.94.14.40</text>
+
+          <rect x="795" y="295" width="155" height="45" rx="6" fill="white" stroke="#d35400" stroke-width="1.5"></rect>
+          <text x="872" y="313" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#d35400">gateway.teleyemen</text>
+          <text x="872" y="329" text-anchor="middle" font-size="10" fill="#555">195.94.13.202</text>
+
+          <rect x="780" y="415" width="175" height="55" rx="6" fill="white" stroke="#d35400" stroke-width="1.5"></rect>
+          <text x="867" y="435" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#d35400">gateway2 / gateway3</text>
+          <text x="867" y="451" text-anchor="middle" font-size="10" fill="#555">195.94.10.244 / 195.94.13.72</text>
+          <text x="867" y="463" text-anchor="middle" font-size="10" fill="#777">(MX Records)</text>
+
+          <!-- ========== COLLAB GROUP (bottom) ========== -->
+          <rect x="355" y="530" width="250" height="55" rx="8" fill="#8e44ad" stroke="#6c3483" stroke-width="1.5"></rect>
+          <text x="480" y="554" text-anchor="middle" font-size="13" font-weight="bold" fill="white">📞  خوادم التعاون</text>
+          <text x="480" y="574" text-anchor="middle" font-size="10" fill="#e8daef">Collaboration / MeetMe / VoIP</text>
+
+          <!-- Collab sub-nodes -->
+          <rect x="185" y="670" width="245" height="55" rx="6" fill="white" stroke="#8e44ad" stroke-width="1.5"></rect>
+          <text x="307" y="690" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#8e44ad">exp-e1.teleyemen.com.ye</text>
+          <text x="307" y="706" text-anchor="middle" font-size="10" fill="#555">195.94.13.68</text>
+          <text x="307" y="718" text-anchor="middle" font-size="9.5" fill="#8e44ad">(meetme / SIP / SIPS)</text>
+
+          <rect x="530" y="670" width="245" height="55" rx="6" fill="white" stroke="#8e44ad" stroke-width="1.5"></rect>
+          <text x="652" y="690" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#8e44ad">exp-e2.teleyemen.com.ye</text>
+          <text x="652" y="706" text-anchor="middle" font-size="10" fill="#555">195.94.13.69</text>
+          <text x="652" y="718" text-anchor="middle" font-size="9.5" fill="#8e44ad">(meetme / SIP / SIPS)</text>
+
+          <!-- ========== SERVICES GROUP (left) ========== -->
+          <rect x="100" y="330" width="200" height="55" rx="8" fill="#c0392b" stroke="#922b21" stroke-width="1.5"></rect>
+          <text x="200" y="354" text-anchor="middle" font-size="13" font-weight="bold" fill="white">🔧  الخدمات المساندة</text>
+          <text x="200" y="374" text-anchor="middle" font-size="10" fill="#fadbd8">Support Services</text>
+
+          <!-- Services sub-nodes -->
+          <rect x="25" y="470" width="140" height="45" rx="6" fill="white" stroke="#c0392b" stroke-width="1.5"></rect>
+          <text x="95" y="489" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#c0392b">vpn.teleyemen</text>
+          <text x="95" y="505" text-anchor="middle" font-size="10" fill="#555">195.94.13.10</text>
+
+          <rect x="130" y="470" width="140" height="45" rx="6" fill="white" stroke="#c0392b" stroke-width="1.5"></rect>
+          <text x="200" y="489" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#c0392b">drive.teleyemen</text>
+          <text x="200" y="505" text-anchor="middle" font-size="10" fill="#555">195.94.13.94</text>
+
+          <rect x="235" y="470" width="140" height="45" rx="6" fill="white" stroke="#c0392b" stroke-width="1.5"></rect>
+          <text x="305" y="489" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#c0392b">ccp.teleyemen</text>
+          <text x="305" y="505" text-anchor="middle" font-size="10" fill="#555">195.94.13.50</text>
+
+          <rect x="105" y="565" width="190" height="45" rx="6" fill="white" stroke="#c0392b" stroke-width="1.5"></rect>
+          <text x="200" y="583" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#c0392b">cp / hosting.teleyemen</text>
+          <text x="200" y="599" text-anchor="middle" font-size="10" fill="#555">195.94.13.225</text>
+
+          <!-- ========== LEGEND ========== -->
+          <rect x="30" y="758" width="900" height="50" rx="8" fill="white" stroke="#dee2e6" stroke-width="1"></rect>
+          <text x="480" y="774" text-anchor="middle" font-size="11" font-weight="bold" fill="#555">مفتاح الألوان:</text>
+          <!-- items -->
+          <rect x="50" y="780" width="14" height="14" rx="3" fill="#2c3e50"></rect>
+          <text x="70" y="792" font-size="10" fill="#333">النطاق الرئيسي</text>
+          <rect x="185" y="780" width="14" height="14" rx="3" fill="#7f8c8d"></rect>
+          <text x="205" y="792" font-size="10" fill="#333">DNS Servers</text>
+          <rect x="320" y="780" width="14" height="14" rx="3" fill="#27ae60"></rect>
+          <text x="340" y="792" font-size="10" fill="#333">خوادم الويب</text>
+          <rect x="450" y="780" width="14" height="14" rx="3" fill="#d35400"></rect>
+          <text x="470" y="792" font-size="10" fill="#333">خوادم البريد</text>
+          <rect x="590" y="780" width="14" height="14" rx="3" fill="#8e44ad"></rect>
+          <text x="610" y="792" font-size="10" fill="#333">خوادم التعاون / VoIP</text>
+          <rect x="760" y="780" width="14" height="14" rx="3" fill="#c0392b"></rect>
+          <text x="780" y="792" font-size="10" fill="#333">الخدمات المساندة</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Conclusion -->
+    <div class="section">
+      <p>
+        تُظهر البيانات المجمعة أن teleyemen.com.ye يعمل ضمن بنية تحتية رقمية متكاملة ومعقدة، تعكس حجم الشركة كمزود رئيسي
+        لخدمات الاتصالات. التعدد في الخوادم والخدمات (بين الويب، والبريد، والاتصال الصوتي، والاستضافة) وتوزيعها على عدة
+        عناوين IP يؤكد على وجود استراتيجية لتوزيع الأحمال وضمان استمرارية الخدمات.
+      </p>
+    </div>
+  
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
